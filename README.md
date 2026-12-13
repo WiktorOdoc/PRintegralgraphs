@@ -89,4 +89,5 @@ Compared with the sequential version, the OpenMP version was **5.63 x** faster a
 | Previously known integral graphs  | 14 |
 | Graphs searched in this project | about 5,200,000,000 |
 | Newly found connected integral graphs | 0 |
+
 Assuming graph generation adds no delay, searching the full graph space with CUDA would take approximately **47.5 hours**. With OpenMP, it would take approximately **194.8 hours**.
